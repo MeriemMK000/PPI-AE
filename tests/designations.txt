@@ -1,0 +1,306 @@
+GROUPE ELECTROGENE CUMMINS 1000KVA|8502.13|1
+Filtre à huile CAT 1R-0716|8421.23|1
+Joint torique NBR 50x3|4016.93|1
+Roulement SKF 6205-2RS|8482.10|1
+Câble U1000 R2V 4x16 mm²|8544.49|1
+Disjoncteur Schneider NSX400F 3P|8536.20,8535|1
+Transformateur HTA/BT 630 KVA 30/0,4 KV|8504.21|1
+Transfo de courant 200/5A|8504.31|1
+Cellule HTA SM6 24kV|8537.20|1
+Pompe immergée 15 kW|8413.70|1
+Vis CHC M12x50 inox A4|7318.15|1
+Boulon HM 16x60 cl 8.8|7318.15|1
+Tôle acier S235 ep 10mm|7208|1
+Tôle galvanisée 1500x3000x2|7210|1
+HEA 200 S275|7216.33|1
+Cornière 50x50x5|7216.21|1
+Tube inox 304 DN50|7306.40,7304.41|1
+Coude 90° acier DN100|7307|1
+Bride PN16 DN80|7307|1
+Vanne papillon DN150|8481.80|1
+Electrovanne 24VDC 1/2"|8481.80|1
+Manomètre 0-16 bar|9026.20|1
+Sonde PT100|9025.19|1
+Détecteur de fumée|8531.10|1
+Extincteur CO2 5kg|8424.10|1
+Peinture époxy RAL 7035|3208|1
+Huile moteur 15W40 fût 208L|2710.19|1
+Graisse multiservice|2710.19,3403|1
+Liquide de refroidissement|3820|1
+Batterie 12V 200Ah|8507|1
+Chargeur de batterie 24V|8504.40|1
+Onduleur 3KVA|8504.40.41|1
+Variateur de vitesse ABB 75KW|8504.40.50|1
+Moteur électrique triphasé 55KW 1500tr/min|8501.52,8501.53|1
+Alternateur Leroy Somer 1250 kVA|8501.6|1
+Automate Siemens S7-1500|8537.10|1
+Ecran HMI 10 pouces|8537.10,8528|1
+PC portable Dell i7|8471.30|1
+Imprimante laser HP|8443.32|1
+Switch Cisco 24 ports|8517.62|1
+Câble RJ45 Cat6|8544.42|1
+Casque de chantier|6506.10|1
+Gants anti coupure|6116|1
+Chaussures de sécurité|6403,6401,6402|1
+Harnais antichute|6307|1
+Lunettes de protection|9004.90|1
+Electrode de soudure E7018|8311.10|1
+Poste à souder TIG|8515.3|1
+Meuleuse Bosch 230mm|8467.29|1
+Disque à tronçonner|6804|1
+Foret HSS 10mm|8207.50|1
+Perceuse visseuse sans fil|8467.2|1
+Courroie trapézoïdale|4010.3|1
+Pneu 315/80R22.5|4011.20|1
+Plaquettes de frein|8708.30|1
+Climatiseur split 18000 BTU|8415.10|1
+Projecteur LED 200W|9405|1
+Chemin de câble galvanisé 300mm|7308,7326|1
+Presse étoupe M20|8547,7326,3926|1
+Cosse cuivre 95mm²|8536.90|1
+Panneau solaire 550W mono|8541.43|1
+Structure de fixation panneaux PV|7308,7610|1
+Connecteur MC4|8536|1
+Turbocompresseur|8414.80|1
+Injecteur diesel|8409.99|1
+Culasse moteur|8409.99|1
+Piston moteur diesel|8409.99|1
+Segments de piston|8409.99|1
+Radiateur groupe électrogène|8708.91,8419,8409|1
+Démarreur 24V|8511.40|1
+Courroie alternateur|4010.3|1
+Oil filter|8421.23|1
+Circuit breaker 630A|8536.20|1
+Power cable 1x240mm2 XLPE|8544.49,8544.60|1
+Diesel generator 500 kVA|8502.13|1
+Ball bearing 6310|8482.10|1
+Gasket kit|8484|1
+Steel pipe seamless 4"|7304|1
+Pressure transmitter|9026.20|1
+Control valve|8481.80|1
+Air compressor 7.5kW|8414.80,8414.40|1
+Cooling fan|8414.59|1
+Fuse 100A|8536.10|1
+Insulator 36kV|8546|1
+Lightning arrester|8535.40|1
+Papier A4 80g|4802.56|1
+Chaise de bureau|9401|1
+Cartouche toner|8443.99|1
+Ciment CPJ 42.5|2523.29|1
+Rond à béton 12mm|7214.20|1
+Carrelage 60x60|6907|1
+Contreplaqué 18mm|4412|1
+Isolateur composite 60kV|8546.90,8546|1
+Batterie condensateur 400kVAR|8532.10|1
+Relais de protection|8536.4|1
+Contacteur LC1D32|8536.49|1
+Bouton poussoir|8536.50|1
+Compteur d'énergie triphasé|9028.30|1
+Echangeur à plaques|8419.50|1
+Chaudière vapeur|8402|1
+Turbine à gaz 25MW|8411.8|1
+Chariot élévateur 3T|8427.20,8427.10|1
+Pont roulant 10T|8426.11|1
+Camion plateau 19T|8704.22|1
+Pièces de rechange moteur|8409,8487|1
+Kit joints pompe|8484|1
+Câble souple H07RN-F 3G2.5|8544.49|2
+CABLE ARME U1000 RVFV 5G16|8544.49|2
+Disj. magnétothermique 16A courbe C|8536.20|2
+Bloc différentiel 30mA|8536.20,8536.30,8538|2
+Gaine ICTA Ø20|3917|2
+Boîte de dérivation étanche 100x100|8536.90,3925,8538|2
+Projecteur halogène 500W|9405|2
+Spot encastrable LED 7W|9405|2
+Groupe électro-pompe centrifuge 30 m3/h|8413.70|2
+Clapet anti-retour DN100 fonte|8481.30|2
+Filtre à sable piscine|8421.21|2
+Vase d'expansion 100L|7309,7310,7311,8403,8419|2
+Tuyau PEHD PN16 diam 110|3917.21|2
+Coude PVC 90 diam 100|3917.40|2
+Ecrou H M16 zingué|7318.16|2
+Rondelle plate M12 inox|7318.22|2
+Tige filetée M10 1m|7318.15|2
+Cheville métallique M12x100|7318.19,7318.15|2
+Electrode basique 3.25 mm E7018|8311.10|2
+Disque diamant 230mm béton|6804.21|2
+Clé à choc 1/2 pneumatique|8467|2
+Jeu de clés mixtes 8-32 mm|8204.11|2
+Caisse à outils complète 120 pièces|8206|2
+Multimètre Fluke 179|9030.31,9030.32|2
+Pince ampèremétrique|9030|2
+Huile hydraulique ISO VG 46|2710.19|2
+Graisse lithium EP2 cartouche 400g|2710.19,3403|2
+Batterie 12V 100Ah pour groupe|8507|2
+Alternateur 24V 80A camion|8511.50|2
+Kit de joints culasse CAT 3516|8484|2
+Pompe à injection Bosch|8413.30|2
+Injecteur Cummins QSK60|8409.99|2
+Régulateur de tension AVR SX460|9032.89|2
+Module de commande DSE 7320|8537.10|2
+Arrêt d'urgence coup de poing|8536.50|2
+Relais thermique LRD32|8536.4|2
+Transformateur de tension 30kV/100V|8504.3|2
+Isolateur porcelaine 30 kV|8546.20|2
+Câble almelec 34.4 mm²|7614|2
+Poteau métallique galvanisé 12m|7308.20|2
+Onduleur central 2500 kW photovoltaïque|8504.40.4|2
+Panneaux PV bifacial 585 Wc|8541.43|2
+Tracker solaire monoaxial|7308,8479|2
+Station météo|9015.80|2
+Pyranomètre|9015.80,9027.50|2
+Caméra dôme IP 4MP|8525.89|2
+Ordinateur de bureau HP i5 8Go|8471|2
+Ecran 24 pouces Dell|8528.52|2
+Vidéoprojecteur Epson|8528.62|2
+Photocopieur multifonction Canon|8443.31|2
+Ramette papier A3|4802.56|2
+Stylo bille bleu|9608.10|2
+Bureau direction 180cm|9403|2
+Armoire vestiaire 2 portes|9403|2
+Climatiseur 24000 BTU inverter|8415.10|2
+Ventilateur industriel mural|8414.5|2
+Extincteur poudre ABC 9kg|8424.10|2
+Détecteur optique de fumée adressable|8531.10|2
+Combinaison de travail coton|6211|2
+Bottes de sécurité PVC S5|6401|2
+Gants latex jetables|4015|2
+Lunettes de soudeur|9004.90|2
+Ciment CEM II 42.5|2523.29|2
+Treillis soudé 150x150x6|7314.20|2
+Tôle striée 3mm|7208|2
+IPE 200|7216.32|2
+Tube carré 40x40x3|7306.61|2
+Plaque PVC expansé 10mm|3921|2
+Panneau sandwich 60mm|7308,3921|2
+Membrane bitumineuse|6807|2
+Peinture glycéro blanche 25kg|3208|2
+Enduit façade|3214|2
+Chariot élévateur diesel 5T Toyota|8427.20|2
+Nacelle ciseaux électrique 12m|8427.10,8428.90|2
+Camion benne 6x4 Sinotruk|8704.23|2
+Pick-up double cabine Toyota Hilux|8704|2
+Pneu 1200R24|4011.20,4011.80|2
+Filtre habitacle|8421.39|2
+Liquide de frein DOT4|3819|2
+Courroie crantée|4010.3|2
+Roulement à rouleaux coniques 32210|8482.20|2
+Réducteur de vitesse SEW|8483.40|2
+Vérin pneumatique double effet 63x100|8412.31|2
+Tuyau hydraulique haute pression|4009|2
+Raccord hydraulique 3/4"|7307|2
+Manomètre glycérine|9026.20|2
+Débitmètre électromagnétique DN80|9026.10|2
+Analyseur de gaz|9027.10|2
+Thermomètre infrarouge|9025.19|2
+Balance électronique 150kg|8423|2
+Compresseur à vis 75 kW Atlas Copco|8414.80|2
+Sécheur d'air|8421.39,8419|2
+Machine à laver industrielle 25kg|8450|2
+Réfrigérateur 300L|8418.10,8418.2|2
+Eau de javel 5L|2828.90,3808|2
+Savon liquide main|3401.30,3402.50|2
+Hex bolt M20x80 grade 8.8|7318.15|2
+Stainless steel flange DN100|7307.21|2
+Electric motor 11kW IE3|8501.52|2
+Hydraulic pump|8413.60,8413.50|2
+Temperature transmitter|9025,9026|2
+Spare parts for diesel engine|8409.99|2
+Safety shoes size 42|6403,6402|2
+LED lamp 18W E27|8539.52|2
+Copper busbar 100x10|7407.10|2
+Battery charger 48V 50A|8504.40|2
+Cable tray 300mm|7308,7326|2
+Vibration sensor|9031.80,9026|2
+Coupling rubber element|4016,8483|2
+Air filter element|8421|2
+Câble armé alu 3x150 mm² 18/30 kV|8544.60|2
+Parafoudre BT type 2|8536.30,8535.40|2
+Disjoncteur ouvert Masterpact 3200A|8536.20|2
+Sectionneur de terre 36 kV|8535.30|2
+Transformateur 160 kVA 30kV/400V H59|8504.21|2
+Transformateurs de puissance 2500 KVA|8504.22|2
+TGBT 2500A|8537.10|2
+Coffret de comptage triphasé|8537.10|2
+Batteries OPZS 2V 1000Ah|8507.20|2
+Pompes doseuses à membrane|8413.50|2
+Surpresseur incendie 60 m3/h|8413.70|2
+Robinet à bille 1" laiton|8481.80|2
+Tubes acier noir DN 80|7306.30|2
+Tés égaux inox 316L|7307.2|2
+Boulons haute résistance HR M20|7318.15|2
+Rivets aveugles alu 4x10|7616.10,7318.23|2
+Fers plats 40x5|7214,7211,7216|2
+Plaque inox 304 2mm|7219|2
+Poutrelles IPN 160|7216.32|2
+Bacs acier nervurés 0.75|7210|2
+Laine de roche 50mm|6806.10|2
+Contre-plaqué marine 15 mm|4412|2
+Bastaings bois rouge|4407|2
+Peinture antirouille grise|3208|2
+Diluant synthétique|3814|2
+Silicone transparent cartouche|3214.10|2
+Huile moteur 15W-40 API CI-4|2710.19|2
+Filtres gasoil Fleetguard FF5488|8421.23|2
+Préfiltre séparateur d'eau|8421|2
+Courroies Gates 8PK|4010.3|2
+Joints de culasse|8484.10|2
+Thermostat moteur|9032.10|2
+Electro-aimant d'arrêt|8505.90|2
+Capteur pression huile VDO|9026.20|2
+Sonde de niveau gasoil|9026.10|2
+Câble USB imprimante|8544.42|2
+Disque dur externe 2To|8471.70|2
+Serveur Dell PowerEdge R750|8471.50|2
+Onduleur APC 1500VA|8504.40.4|2
+Téléphone IP Yealink|8517.18|2
+Point d'accès WiFi Ubiquiti|8517.62|2
+Chaises visiteurs|9401|2
+Table de réunion 10 places|9403|2
+Papier hygiénique rouleau|4818.10|2
+Gants de manutention enduits nitrile|6116,4015|2
+Casques antibruit|3926.90,8518.30|2
+Gilets haute visibilité|6307,6110,6211|2
+Harnais de sécurité 2 points|6307|2
+Extincteurs à eau pulvérisée 6L|8424.10|2
+Lances incendie|8424,8481|2
+Centrale de détection incendie 8 zones|8531.10|2
+Perforateur burineur SDS Max Hilti|8467.21|2
+Coffret douilles 1/2|8204.20,8206|2
+Baguettes inox TIG ER308L|8311,7223,7229|2
+Meules à ébarber 230x6|6804.22|2
+Poste de soudage à l'arc inverter 250A|8515.3|2
+Cric hydraulique bouteille 20T|8425.42|2
+Palan électrique 5T|8425.11|2
+Grue mobile 50T Liebherr|8426.41,8705.10|2
+Compacteur monocylindre 18T|8429.40|2
+Bétonnière 350L|8474.31|2
+Camion citerne 20000L|8704,8716|2
+Minibus 15 places|8702|2
+Pneus 265/65R17|4011.10|2
+Mâchoires de frein|8708.30|2
+Phares avant Hilux|8512.20|2
+Climatiseurs armoire 48000 BTU|8415|2
+Chauffe-bain à gaz|8419.11,8419.19|2
+Fontaine à eau|8418.69|2
+Aerial work platform|8427.10,8428.90|2
+Copper cable lugs 70mm2|8536.90|2
+Insulating tape 19mm|3919.10|2
+Plate heat exchanger gasket|8484,4016|2
+Level switch|9026.10,9032|2
+Emergency stop button|8536.50|2
+Programmable logic controller CPU|8537.10|2
+Flexible coupling|8483.60|2
+Cylinder head gasket|8484.10|2
+Turbocharger Holset|8414.80|2
+Water pump for Perkins engine|8413.30|2
+Silicagel|2811.22|2
+Rallonge électrique 25m|8544.42|2
+Interrupteur va-et-vient Legrand|8536.50|2
+Prises murales 16A 2P+T|8536.69|2
+Tubes LED T8 18W|8539.52|2
+Bitume 40/50|2713.20|2
+Sable fin|2505|2
+Carreaux faïence 20x30|6907|2
+Sac poubelle 100L|3923.2|2
+Lait en poudre 26%|0402|2

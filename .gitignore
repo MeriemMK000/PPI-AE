@@ -1,0 +1,38 @@
+# Dépendances
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets et réglages locaux
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Construction
+dist/
+build/
+*.log
+
+# Données sources en clair et fichiers de travail (seul data/tarif.txt, chiffré, est versionné)
+data/*.json
+travail/
+*.pdf
+
+# Fichiers Excel des utilisateurs
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+
+# Éditeurs et systèmes
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

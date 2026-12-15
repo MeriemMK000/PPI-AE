@@ -1,0 +1,598 @@
+groupe electrogene,generator set,genset,diesel generator,generating set,generatrice : 8502.1 8502.2 8502.39
+groupe electrogene gaz,groupe electrogene essence,gas generator,groupe electrogene gaz naturel : 8502.2
+alternateur,alternator,synchronous generator : 8501.6
+alternateur vehicule,alternateur voiture,alternateur camion,alternateur 24v,alternateur 12v : 8511.50
+demarreur,starter motor : 8511.40
+demarreur progressif,soft starter,demarreur electronique : 8504.40.5 8504.40
+demarreur etoile triangle,demarreur direct : 8536.49 8537.10
+bougie allumage,spark plug : 8511.10
+bougie prechauffage,glow plug : 8511.80
+bobine allumage,magneto : 8511.30 8511.20
+filtre huile,oil filter,filtre carburant,filtre gasoil,filtre gazole,fuel filter,filtre diesel,engine oil filter : 8421.23
+filtre air,air filter,filtre air moteur : 8421.31
+filtre hydraulique,hydraulic filter : 8421.29
+filtre eau,water filter : 8421.21
+element filtrant,cartouche filtrante,filter element,filter cartridge : 8421.99
+filtre,filter : 8421.29
+separateur huile,separateur eau,coalesceur : 8421.29
+joint torique,o ring,joint caoutchouc,joint nbr,joint viton,joint epdm,bague etancheite,joint spi,joint levre,oil seal,rubber seal : 4016.93
+joint culasse,head gasket,joint metalloplastique : 8484.10
+joint garniture mecanique,garniture mecanique,mechanical seal : 8484.20
+joint plat,joint spirale,spiral wound gasket : 8484.10
+joint,gasket,pochette joint,gasket kit,jeu joint,seal kit,kit joint : 8484.90 8484.10
+roulement bille,ball bearing,deep groove : 8482.10
+roulement conique,tapered roller bearing,roulement rouleaux conique : 8482.20
+roulement rouleaux,roller bearing,roulement rouleaux spherique,spherical roller : 8482.30 8482.50
+roulement aiguille,needle bearing : 8482.40
+roulement,bearing : 8482.10
+palier,coussinet,bearing housing,plain bearing,pillow block : 8483.30
+engrenage,reducteur,gearbox,reducteur vitesse,multiplicateur,gear reducer,motoreducteur : 8483.40
+poulie,pulley,volant moteur,flywheel : 8483.50
+accouplement,coupling,embrayage industriel : 8483.60
+arbre transmission,vilebrequin,crankshaft,arbre came,camshaft,arbre : 8483.10
+chaine transmission,chaine rouleaux,roller chain : 7315.11
+chaine acier,chaine,chain : 7315.8
+courroie,belt,v belt,courroie trapezoidale,timing belt,courroie distribution : 4010.3
+bande transporteuse,conveyor belt,tapis convoyeur : 4010.1
+cable haute tension,cable hta,cable mt,cable 30kv,cable moyenne tension,hv cable,mv cable : 8544.60
+cable electrique,cable,power cable,cable u1000,cable r2v,cable cuivre,cable basse tension,fil electrique,cable controle,control cable,cable souple,electrical cable,cable isole : 8544.49
+cable aluminium isole,cable torsade : 8544.49 8544.60
+cable reseau,cable rj45,cable ethernet,cordon rj45,patch cord,cable informatique,cordon,cordon alimentation,cable connectorise,network cable,cable hdmi,cable usb,rallonge : 8544.42
+cable coaxial,coaxial cable : 8544.20
+cable fibre optique,fibre optique,fiber optic cable,optical fiber : 8544.70
+cable terre,cable cuivre nu,cuivre nu,cablette terre,cablette cuivre,bare copper : 7413.00
+cable acier,elingue cable,wire rope,hauban,elingue acier : 7312.10
+conducteur almelec,almelec,cable almelec,conducteur aluminium nu,cable aluminium acier,acsr,aluminium nu : 7614
+elingue,elingue textile,sangle levage,sling : 5609.00 6307.90
+disjoncteur moyenne tension,disjoncteur hta,disjoncteur 36kv,disjoncteur vide,disjoncteur sf6,disjoncteur haute tension,vacuum circuit breaker : 8535.21 8535.29
+disjoncteur,circuit breaker,mccb,mcb,disjoncteur differentiel,acb,disjoncteur moteur,interrupteur differentiel : 8536.20 8535.21
+sectionneur haute tension,sectionneur hta,interrupteur sectionneur hta,disconnector,sectionneur 36kv : 8535.30
+sectionneur,interrupteur sectionneur,load break switch : 8536.50 8535.30
+fusible,fuse,cartouche fusible : 8536.10 8535.10
+fusible hta,fusible hpc,fusible moyenne tension : 8535.10
+contacteur,contactor : 8536.49 8536.41
+relais protection,protection relay,relais numerique,relais sepam : 8536.49 8537.10
+relais,relay,relais thermique,thermal relay,minuterie,temporisateur : 8536.41 8536.49
+bouton poussoir,push button,interrupteur,commutateur,switch button,selecteur,arret urgence,fin course,limit switch,inverseur,va et vient,detecteur proximite,proximity switch : 8536.50
+prise courant,prise electrique,fiche electrique,socket,plug,prise,fiche : 8536.69
+connecteur mc4,connecteur,connector,bornier,borne,terminal block,boite jonction,junction box,boite derivation,cosse,cable lug,cosse cuivre,manchon jonction,domino,connecteur solaire : 8536.90
+douille lampe,lamp holder : 8536.61
+parafoudre,parasurtenseur,surge arrester,lightning arrester,surge protector,spd,limiteur surtension : 8535.40 8536.30
+paratonnerre : 8535.40
+cellule hta,cellule mt,cellule moyenne tension,switchgear,mv switchgear,tableau mt,cellule sm6,rmu,poste compact : 8537.20
+tableau electrique,armoire electrique,coffret electrique,tgbt,tableau distribution,armoire commande,control panel,lv switchgear,coffret,pupitre,armoire,distribution board : 8537.10
+automate,plc,automate programmable,module automate,module entree sortie,io module,hmi,ecran hmi,ihm,pupitre operateur,controleur : 8537.10
+transformateur courant,current transformer,transformateur tension,transformateur mesure,voltage transformer,transformateur intensite,tc tp : 8504.31 8504.32
+transformateur sec,dry type transformer,transformateur resine : 8504.34 8504.33 8504.32 8504.31
+transformateur,transformer,transformateur puissance,power transformer,transformateur hta,transformateur huile,transformateur distribution : 8504.21 8504.22 8504.23
+onduleur,ups,inverter,onduleur solaire,solar inverter : 8504.40.4
+variateur,variateur vitesse,frequency converter,vfd,convertisseur frequence,drive : 8504.40.5
+redresseur,rectifier : 8504.40.3
+chargeur batterie,battery charger,chargeur : 8504.40.2 8504.40.1
+alimentation,power supply,bloc alimentation,adaptateur secteur : 8504.40
+self,inductance,bobine,reactor,reactance : 8504.50
+batterie condensateur,capacitor bank,condensateur puissance,batterie compensation,condensateur cos phi : 8532.10
+condensateur,capacitor : 8532.2
+condensateur climatisation,condenseur : 8418.99 8419.50
+resistance chauffante,thermoplongeur,heating element,heater element : 8516.80
+resistance,resistor : 8533.2
+batterie lithium,lithium battery,bess,batterie lithium ion : 8507.60
+batterie demarrage,batterie voiture,batterie vehicule,batterie camion,car battery,starting battery : 8507.10
+batterie stationnaire,batterie gel,batterie agm,batterie solaire,batterie opzs,batterie onduleur : 8507.20
+batterie,battery,accumulateur : 8507.10 8507.20
+batterie nickel,batterie ni cd : 8507.30
+pile,pile alcaline : 8506.10
+moteur electrique triphase,moteur asynchrone,electric motor,moteur triphase,induction motor,moteur electrique : 8501.5
+moteur monophase : 8501.40
+moteur courant continu,dc motor,moteur dc : 8501.3
+moteur pas pas,servomoteur,servo motor : 8501.5 8501.10
+moteur diesel,diesel engine,moteur thermique : 8408.90 8408.20
+moteur essence : 8407.90
+moteur hydraulique,hydraulic motor : 8412.29
+verin hydraulique,hydraulic cylinder : 8412.21
+verin pneumatique,pneumatic cylinder,air cylinder : 8412.31
+verin,cylinder : 8412.21
+cric,jack,verin levage : 8425.42
+piston,segment piston,culasse,cylinder head,injecteur,injector,chemise cylindre,bielle,soupape,connecting rod,cylinder liner,carter moteur,collecteur echappement,piece moteur,piece rechange moteur,engine part,culbuteur,piston ring,bloc moteur,valve guide : 8409.99
+pompe injection,fuel injection pump,pompe carburant,pompe gasoil,fuel pump,pompe huile,pompe eau moteur,oil pump : 8413.30
+turbocompresseur,turbocharger,turbo : 8414.80
+radiateur moteur,radiateur groupe electrogene,radiateur camion,radiateur voiture,radiator : 8708.91 8419.50
+pot echappement,silencieux,muffler,echappement : 8708.92
+pompe centrifuge,centrifugal pump,pompe surface : 8413.70
+pompe immergee,pompe immergeable,submersible pump,pompe forage,electropompe immergee : 8413.70
+pompe doseuse,dosing pump,pompe piston,pompe membrane,reciprocating pump : 8413.50
+pompe engrenage,pompe vis,gear pump,pompe hydraulique,hydraulic pump,pompe palette : 8413.60
+pompe relevage,pompe,pump,electropompe,motopompe,surpresseur,groupe motopompe : 8413.70
+pompe beton : 8413.40
+pompe vide,vacuum pump : 8414.10
+piece pompe,roue pompe,impeller,corps pompe : 8413.91
+compresseur frigorifique,compresseur climatiseur,refrigeration compressor : 8414.30
+compresseur,air compressor,compresseur air,screw compressor,compressor : 8414.80
+ventilateur,fan,extracteur air,cooling fan,ventilateur centrifuge,axial fan,extracteur,blower,soufflante : 8414.59
+ventilateur plafond,ventilateur pied : 8414.51
+hotte : 8414.60
+electrovanne,solenoid valve,vanne papillon,butterfly valve,vanne,valve,vanne guillotine,gate valve,ball valve,vanne bille,vanne regulation,control valve,robinet vanne,globe valve,vanne motorisee,vanne sphere : 8481.80
+clapet,clapet anti retour,check valve,clapet non retour : 8481.30
+soupape surete,safety valve,soupape securite : 8481.40
+detendeur,reducteur pression,pressure regulator,regulateur pression : 8481.10
+distributeur hydraulique,distributeur pneumatique,hydraulic valve : 8481.20
+robinet,mitigeur,tap,faucet,melangeur,robinetterie : 8481.80
+actionneur vanne,piece vanne : 8481.90
+vis,boulon,bolt,screw,vis chc,tige filetee,vis tete hexagonale,threaded rod,boulonnerie,visserie,stud bolt,goujon,hex bolt : 7318.15
+ecrou,nut : 7318.16
+vis bois,vis agglomere : 7318.12
+vis autoforeuse,vis autotaraudeuse,vis tole,self drilling : 7318.14
+tirefond : 7318.11
+rondelle,washer,rondelle plate : 7318.22
+rondelle grower,rondelle frein,spring washer,rondelle ressort : 7318.21
+rivet : 7318.23
+goupille,cotter pin,clavette : 7318.24
+cheville,ancrage,anchor bolt,cheville mecanique : 7318.19
+cheville plastique,cheville nylon,collier serrage plastique,collier cable,cable tie,colson,presse etoupe plastique : 3926.90
+presse etoupe,cable gland : 8547.20 7326.90 3926.90
+clou,pointe,nail,agrafe : 7317.00
+collier serrage,hose clamp,collier fixation,pipe clamp,collier : 7326.90
+ressort,spring : 7320.20
+tole galvanisee,galvanized sheet,tole prelaquee : 7210.49
+tole ondulee,tole nervuree,bac acier,tn40 : 7210.41 7210.49
+tole inox,stainless sheet,plaque inox : 7219.3 7219.2
+tole aluminium,aluminium sheet,plaque aluminium,tole alu : 7606.11 7606.12
+tole cuivre : 7409.11
+tole laminee froid,cold rolled sheet : 7209.1 7209.2
+tole acier,tole,steel plate,tole noire,hot rolled plate,tole laminee chaud,steel sheet,tole larmee : 7208.51 7208.5
+hea,heb,poutrelle hea,h beam,heavy beam : 7216.33
+ipe,ipe 200,ipn,poutrelle,poutre acier,i beam : 7216.32
+upn,upe,profile u,u channel : 7216.31
+corniere,angle bar,steel angle : 7216.21 7216.40
+profile acier,steel profile : 7216.50
+rail din : 7216.91 7326.90
+rail chemin fer : 7302.10
+rond beton,fer beton,rebar,acier beton,barre ha : 7214.20
+fil machine,wire rod : 7213.91
+rond acier,barre acier,round bar,steel bar,fer rond,fer plat,fer carre,acier rond,flat bar : 7214.99 7214.91
+barre inox,rond inox,stainless bar : 7222.11
+barre cuivre,jeu barre,busbar,copper bar : 7407.10
+barre laiton : 7407.21
+profile aluminium,aluminium profile : 7604.29 7604.21
+treillis soude,wire mesh : 7314.20
+grillage : 7314.39
+caillebotis,grating : 7308.90
+fil attache,fil fer,iron wire,fil galvanise : 7217.20 7217.10
+tube inox,stainless pipe,stainless tube,tuyau inox : 7306.40 7304.41
+tube acier sans soudure,seamless pipe,steel pipe seamless,tube sans soudure : 7304.39
+tube acier,tube noir,tube galvanise,steel pipe,tuyau acier,tube soude,tube fer : 7306.30
+tube carre,tube rectangulaire,square tube : 7306.61
+tube pvc,tuyau pvc,pvc pipe : 3917.23
+tube pehd,tuyau pehd,tube polyethylene,hdpe pipe : 3917.21
+tube ppr,tuyau ppr : 3917.22
+tube cuivre,copper tube,copper pipe : 7411.10
+tube irl,gaine icta,gaine annelee,gaine electrique,conduit electrique,tube iro,gaine tpc : 3917.32 3917.23
+gaine thermoretractable,heat shrink : 3917.32
+flexible hydraulique,hydraulic hose,tuyau caoutchouc,rubber hose,durite,flexible,hose : 4009.31 4009.21 4009.11
+tuyau arrosage : 3917.39
+flexible inox,flexible metallique,soufflet dilatation,compensateur dilatation,expansion joint : 8307.10
+raccord pvc,coude pvc,raccord pehd,raccord plastique,te pvc,manchon pvc : 3917.40
+raccord cuivre,coude cuivre,raccord laiton : 7412.20 7412.10
+bride inox,raccord inox,coude inox,te inox,tes inox,reduction inox,stainless fitting : 7307.21 7307.22 7307.23
+bride,flange,bride acier : 7307.91
+coude acier,coude,elbow,te acier,reduction acier,raccord soude : 7307.93
+raccord filete,mamelon,manchon filete,raccord union,nipple,raccord,fitting : 7307.92
+manometre,pressure gauge,transmetteur pression,pressure transmitter,capteur pression,pressostat,pressure sensor,pressure transducer : 9026.20
+pressure switch : 9032.20 9026.20
+debitmetre,flow meter,capteur niveau,level transmitter,transmetteur niveau,level sensor,jauge niveau,flowmeter,indicateur niveau : 9026.10
+sonde temperature,sonde pt100,pt100,thermocouple,capteur temperature,temperature sensor,thermometre,transmetteur temperature : 9025.19
+thermostat : 9032.10
+regulateur,controller,regulateur temperature,avr,regulateur tension : 9032.89
+multimetre,multimeter,pince amperemetrique,pince multimetre : 9030.31 9030.32
+voltmetre,amperemetre,megohmmetre,controleur isolement,telluromètre : 9030.33
+oscilloscope : 9030.20
+analyseur reseau,power analyzer,centrale mesure,power meter : 9030.33 9030.39
+compteur energie,compteur electrique,energy meter,compteur electricite : 9028.30
+compteur eau,water meter,compteur liquide : 9028.20
+compteur gaz,gas meter : 9028.10
+analyseur gaz,gas analyzer,detecteur gaz,gas detector : 9027.10
+detecteur fumee,smoke detector,centrale incendie,alarme incendie,fire alarm,detecteur incendie,sirene alarme,alarme intrusion,detecteur mouvement,detecteur presence : 8531.10
+sirene,gyrophare,buzzer,avertisseur : 8531.80
+pied coulisse,calibre,caliper,micrometre : 9017.30
+metre ruban,tape measure,niveau bulle : 9017.80
+niveau laser,theodolite,station totale : 9015.30 9015.20
+balance,pont bascule,weighing scale : 8423.81 8423.82
+extincteur,fire extinguisher : 8424.10
+sprinkler,pistolet peinture,pulverisateur : 8424.20 8424.89
+ria,robinet incendie,lance incendie,poteau incendie,hydrant : 8424.89 8481.80
+tuyau incendie : 5909.00
+nettoyeur haute pression,pressure washer,sableuse : 8424.30
+peinture epoxy,epoxy paint,peinture glycero,peinture polyurethane : 3208.90
+peinture eau,peinture vinylique,peinture acrylique eau,peinture acrylique : 3209.10
+peinture,paint,vernis,primaire,antirouille,laque : 3208.10 3208.90
+diluant,thinner,solvant,decapant peinture : 3814.00
+mastic,silicone joint,silicone,enduit,sealant : 3214.10
+colle,glue,adhesive,loctite,araldite : 3506.10 3506.91
+ruban adhesif,adhesive tape,scotch,ruban isolant,insulating tape : 3919.10
+huile moteur,engine oil,lubrifiant,huile hydraulique,hydraulic oil,huile lubrifiante,huile engrenage,huile transmission,gear oil,huile turbine,huile compresseur : 2710.19.39 2710.19
+huile transformateur,huile dielectrique,transformer oil,huile isolante : 2710.19.39 2710.19
+graisse,grease,graisse lubrifiante : 2710.19 3403.19
+gasoil,diesel fuel,gazole,fioul : 2710.19
+essence carburant : 2710.12
+liquide refroidissement,antigel,coolant,antifreeze : 3820.00
+liquide frein,brake fluid : 3819.00
+gaz refrigerant,refrigerant,r410a,r134a,r32 : 3827 2903.4
+gaz sf6,hexafluorure soufre : 2812.90 2826.90
+oxygene,bouteille oxygene : 2804.40
+azote : 2804.30
+argon : 2804.21
+acetylene : 2901.29
+acide sulfurique,electrolyte batterie : 2807.00
+soude caustique : 2815.11 2815.12
+climatiseur split,climatiseur,air conditioner,climatiseur mural,split : 8415.10
+climatiseur central,chiller,groupe froid,groupe eau glacee,refroidisseur : 8418.69
+centrale traitement air,cta,ventilo convecteur : 8415.83
+refrigerateur,fridge,frigo : 8418.10 8418.2
+congelateur,freezer : 8418.30
+chambre froide : 8418.69
+fontaine eau,water dispenser : 8418.69
+chauffe eau electrique,chauffe eau,water heater,ballon eau chaude : 8516.10
+radiateur electrique,convecteur,electric heater : 8516.29
+radiateur chauffage central,radiateur acier,radiateur fonte : 7322.19 7322.11
+radiateur aluminium : 7616.99
+echangeur plaque,echangeur,heat exchanger,plate heat exchanger,echangeur chaleur,aerorefrigerant : 8419.50
+tour refroidissement,cooling tower : 8419.89
+chaudiere vapeur,steam boiler,generateur vapeur : 8402.12 8402.19
+chaudiere chauffage,chaudiere,boiler : 8403.10
+bruleur,burner : 8416.20 8416.10
+turbine gaz,gas turbine : 8411.8
+turbine vapeur,steam turbine : 8406.8
+turbine hydraulique : 8410.1
+eolienne,wind turbine : 8502.31
+electrolyseur : 8543.30
+panneau solaire,panneau photovoltaique,module photovoltaique,solar panel,pv module,module pv,panneau pv : 8541.43.91
+cellule photovoltaique : 8541.42
+structure fixation panneau,structure pv,structure support,mounting structure,solar mounting,structure metallique,charpente metallique,steel structure,charpente,support panneau,tracker solaire,hangar metallique : 7308.90
+pylone,pylon,poteau metallique,mat eclairage,candelabre,tower : 7308.20
+chemin cable,cable tray,dalle marine,goulotte metallique,echelle cable : 7308.90 7326.90
+goulotte,goulotte pvc,goulotte plastique : 3925.90 3916.20
+porte metallique,porte acier,porte coupe feu,steel door : 7308.30
+echafaudage,etaiement,coffrage metallique,scaffolding : 7308.40
+porte bois : 4418.2
+fenetre aluminium,porte aluminium,menuiserie aluminium : 7610.10
+fenetre pvc,porte pvc : 3925.20
+reservoir acier,cuve acier,citerne,storage tank,reservoir,cuve,bac stockage : 7309.00
+ballon air,bouteille gaz,bouteille air comprime,reservoir air comprime,reservoir pression : 7311.00
+fut acier,fut metallique,bidon metallique : 7310.10
+cuve plastique,reservoir plastique,citerne plastique : 3925.10
+isolateur composite,isolateur synthetique,composite insulator : 8546.90
+isolateur verre,glass insulator : 8546.10
+isolateur ceramique,isolateur porcelaine,porcelain insulator : 8546.20
+isolateur,insulator : 8546.90 8546.20 8546.10
+luminaire led,projecteur led,led floodlight,reglette led,panneau led,spot led,led light : 9405.42 9405.11
+luminaire,projecteur,hublot,light fixture,eclairage exterieur,lighting,lustre,plafonnier,applique,eclairage secours : 9405.42 9405.49 9405.11
+luminaire solaire,lampadaire solaire : 9405.41
+lampe led,ampoule led,led bulb,tube led : 8539.52
+lampe halogene,ampoule halogene : 8539.21
+tube fluorescent,neon : 8539.31
+lampe sodium,lampe iodure : 8539.32
+ampoule,lampe : 8539.52 8539.22
+lampe torche,torche,lampe frontale,flashlight : 8513.10
+pc portable,ordinateur portable,laptop,notebook,tablette : 8471.30
+ordinateur,pc bureau,desktop,unite centrale,ordinateur bureau,workstation,all in one : 8471.41 8471.50
+serveur,server : 8471.50
+clavier,souris,keyboard,mouse,scanner document,lecteur code barre,barcode scanner : 8471.60 8471.90
+disque dur,hard disk,ssd,hdd,baie stockage,nas : 8471.70
+cle usb,carte memoire,flash drive,usb key : 8523.51
+barrette memoire,memoire ram,ram : 8473.30
+carte mere,carte graphique,piece ordinateur : 8473.30
+imprimante,printer,multifonction laser : 8443.32 8443.31
+photocopieur,photocopieur multifonction,copieur,imprimante multifonction,multifonction laser : 8443.31
+traceur : 8443.32
+toner,cartouche toner,cartouche encre,ink cartridge : 8443.99
+switch,routeur,router,modem,point acces,access point,firewall,commutateur reseau,network switch,onduleur reseau,passerelle,wifi : 8517.62
+telephone ip,telephone fixe,ip phone : 8517.18
+smartphone,telephone portable,gsm,telephone mobile : 8517.13 8517.14
+antenne : 8517.71 8529.10
+radio portative,talkie walkie,emetteur recepteur,vhf : 8525.60
+camera surveillance,camera,cctv camera,camera ip,webcam : 8525.89
+enregistreur video,dvr,nvr : 8521.90
+ecran,moniteur,monitor,ecran pc : 8528.52
+televiseur,tv,television : 8528.72
+videoprojecteur,projector,data show : 8528.62
+casque audio,micro casque,ecouteur,headset : 8518.30
+haut parleur,enceinte,speaker : 8518.21 8518.22
+microphone,micro : 8518.10
+amplificateur : 8518.40
+badge,carte puce,carte rfid : 8523.52
+controle acces,lecteur badge,pointeuse : 8543.70 9106.10
+carte electronique,circuit imprime,pcb,electronic board : 8534.00 8537.10
+diode,thyristor,igbt,transistor : 8541.10 8541.30 8541.29
+circuit integre,microcontroleur : 8542.31
+casque chantier,casque securite,casque protection,safety helmet,hard hat : 6506.10
+casque anti bruit,casque antibruit,serre tete antibruit,bouchon oreille,ear muff : 3926.90 8518.30
+gant cuir,gant soudeur,leather glove : 4203.29
+gant latex,gant nitrile,gant caoutchouc,gant menage : 4015.19
+gant anti coupure,gant textile,gant travail,gant enduit,gant,glove,work glove,gant protection : 6116.10 6116.93
+chaussure securite,safety shoe,botte securite,brodequin : 6403.40
+botte caoutchouc,botte pvc,rubber boot : 6401.10 6401.92
+lunette protection,safety glasses,safety goggles : 9004.90
+harnais,harnais antichute,safety harness,ligne vie,longe : 6307.20 6307.90
+gilet haute visibilite,gilet fluorescent,safety vest : 6307.90 6110.30
+combinaison travail,vetement travail,bleu travail,coverall,combinaison,blouse,veste travail : 6211.33 6211.32 6211.43
+pantalon travail,pantalon,trousers : 6203.42 6203.43
+tshirt,polo,t shirt : 6109.10
+masque respiratoire,masque ffp2,respirator,masque gaz,masque poussiere : 6307.90 9020.00
+masque soudeur,masque soudure,welding helmet : 3926.90 6506.10
+electrode soudure,electrode soudage,welding electrode,electrode enrobee,baguette soudure,e7018,e6013 : 8311.10
+fil soudure,fil soudage,welding wire,fil fourre : 8311.20 7229.20
+poste souder,poste soudure,welding machine,poste tig,poste mig,onduleur soudage : 8515.31 8515.39
+fer souder : 8515.11
+chalumeau : 8468.10
+disque tronconner,disque meuler,cutting disc,grinding wheel,disque abrasif,disque meuleuse,meule,disque diamant : 6804.22 6804.21
+papier abrasif,papier verre,toile emeri,sandpaper : 6805.20 6805.10
+foret,drill bit,meche,foret beton : 8207.50
+taraud,filiere,tap drill : 8207.40
+lame scie,saw blade,scie cloche : 8202.39 8202.31
+fraise,plaquette carbure : 8207.70 8209.00
+meuleuse,disqueuse,angle grinder,scie circulaire,visseuse,scie sauteuse,ponceuse,outil electroportatif : 8467.29 8467.22
+perceuse,perceuse visseuse,drill,perforateur,marteau perforateur,rotary hammer,cordless drill,visseuse perceuse : 8467.21
+marteau piqueur,outil pneumatique,cle choc,impact wrench : 8467.89 8467.19
+tronconneuse : 8467.81
+cle molette,cle plate,cle allen,cle mixte,wrench,spanner,jeu cle,cle dynamometrique,torque wrench,cle pipe,cle tube : 8204.11
+cle molette ajustable,adjustable wrench : 8204.12
+douille,coffret douille,socket set : 8204.20
+pince,pliers,pince coupante,pince universelle,tenaille : 8203.20
+pince sertir,sertisseuse : 8203.20
+tournevis,screwdriver : 8205.40
+marteau,hammer,masse : 8205.20
+etau,serre joint,vise clamp : 8205.70
+caisse outil,coffret outil,tool kit,boite outil,tool set,jeu outil : 8206.00
+pelle,pioche,beche,rateau : 8201.10 8201.30
+brouette,diable : 8716.80
+echelle,escabeau,ladder : 7616.99 7326.90
+scie metaux,scie main : 8202.10
+lime,rape : 8203.10
+tour metaux,tour cnc,tour parallele,lathe : 8458.11 8458.19
+fraiseuse,centre usinage,milling machine : 8459.61 8457.10
+perceuse colonne : 8459.29
+presse hydraulique,presse plieuse,plieuse,press brake : 8462.2
+cisaille,guillotine tole : 8462.3
+machine decoupe laser,laser cutting,decoupe plasma : 8456.11 8456.40
+chariot elevateur,forklift,clark,chariot elevateur diesel : 8427.20
+chariot elevateur electrique,gerbeur electrique : 8427.10
+transpalette,pallet truck,gerbeur : 8427.90
+pont roulant,overhead crane,portique : 8426.11
+grue mobile,camion grue,mobile crane : 8426.41 8705.10
+grue tour,tower crane : 8426.20
+grue : 8426.41
+palan electrique,electric hoist : 8425.11
+palan,chain hoist,palan manuel,palan chaine : 8425.19
+treuil,winch : 8425.31 8425.39
+ascenseur,monte charge,elevator : 8428.10
+convoyeur,conveyor,transporteur : 8428.33 8428.39
+nacelle,nacelle elevatrice,table elevatrice : 8427.10 8428.90
+pelle hydraulique,excavator,pelle chenille,pelleteuse : 8429.52
+chargeuse,wheel loader,retrochargeuse : 8429.51 8429.59
+bulldozer : 8429.11
+niveleuse,grader : 8429.20
+compacteur,rouleau compresseur,roller compactor : 8429.40
+betonniere,centrale beton,malaxeur beton,concrete mixer : 8474.31
+concasseur,crusher : 8474.20
+camion benne,dump truck,benne : 8704.23 8704.22
+dumper,tombereau : 8704.10
+camion plateau,camion,truck,camion porteur : 8704.22 8704.23 8704.21
+tracteur routier,tracteur semi remorque : 8701.21
+camionnette,pick up,fourgon,utilitaire : 8704.21 8704.31
+voiture,vehicule leger,vehicule tourisme,vehicule,suv,berline : 8703.22 8703.32
+bus,autocar,minibus : 8702.10
+ambulance : 8703.32
+camion citerne,camion incendie : 8704.23 8705.30
+semi remorque,remorque,trailer,porte engin : 8716.39
+tracteur agricole : 8701.9
+moto,scooter : 8711.20
+pneu camion,pneu poids lourd,truck tyre,pneu bus,pneu 315 80r22 5 : 4011.20
+pneu voiture,pneu tourisme,car tyre : 4011.10
+pneu engin,pneu genie civil,pneu chargeuse : 4011.80
+pneu,pneumatique,tyre,tire : 4011.10 4011.20
+chambre air : 4013.10
+plaquette frein,garniture frein,disque frein,brake pad,machoire frein,frein,brake disc,brake : 8708.30
+amortisseur,shock absorber,suspension : 8708.80
+embrayage,disque embrayage,clutch : 8708.93
+boite vitesse : 8708.40
+jante,wheel rim,roue vehicule : 8708.70
+pare choc : 8708.10
+retroviseur : 7009.10
+pare brise,windshield : 7007.21
+essuie glace,wiper blade,balai essuie glace : 8512.40 8512.90
+phare,feu arriere,headlight,feu vehicule : 8512.20
+klaxon : 8512.30
+piece rechange vehicule,piece detachee camion,spare part truck,rotule,cardan,pont arriere : 8708.99
+papier a4,ramette papier,papier photocopie,copy paper,papier 80g,papier : 4802.56
+cahier,registre,bloc note,agenda : 4820.10 4820.20
+classeur,chemise cartonnee,boite archive,parapheur : 4820.30
+enveloppe : 4817.10
+carton,caisse carton,carton emballage,cardboard box : 4819.10
+etiquette,label : 4821.10
+stylo,bic,ballpoint pen : 9608.10
+marqueur,feutre,surligneur : 9608.20
+crayon : 9609.10
+agrafeuse,perforatrice bureau : 8472.90 8305.90
+calculatrice : 8470.10
+tampon,cachet : 9611.00
+tableau blanc : 9610.00
+destructeur papier : 8472.90
+chaise bureau,fauteuil bureau,office chair,siege bureau,chaise pivotante : 9401.39 9401.31
+chaise,fauteuil,siege,banc,chair,canape : 9401.71 9401.61 9401.80
+bureau,table bureau,desk,office desk,table reunion,meuble bureau : 9403.30
+armoire metallique,vestiaire,caisson metallique,armoire rangement,rayonnage,etagere metallique,shelving,rack : 9403.20 9403.10
+lit,matelas : 9404.29 9403.50
+coffre fort,safe : 8303.00
+cadenas,padlock : 8301.10
+serrure,cylindre serrure,door lock : 8301.40
+charniere,paumelle,hinge : 8302.10
+ciment,cement,ciment portland,cpj,ciment gris : 2523.29
+ciment blanc : 2523.21
+beton refractaire,mortier refractaire,ciment refractaire : 3816.00
+mortier,mortier colle,ciment colle,adjuvant beton : 3824.50 3824.40
+adjuvant,plastifiant beton : 3824.40
+carrelage,faience,tile,carreau,gres cerame : 6907.2
+contreplaque,plywood : 4412.3
+mdf,panneau fibre : 4411.1
+agglomere bois,panneau particule : 4410.11
+bois sapin,madrier,planche,bois rouge,bois coffrage,bastaing : 4407.11 4407.12
+brique : 6904.10
+brique refractaire : 6902.20
+parpaing,agglo : 6810.11
+pave,bordure beton,buse beton,poteau beton : 6810.19 6810.99
+placo,plaque platre,ba13,plaque platre cartonnee : 6809.11
+platre : 2520.20
+sable : 2505.10
+gravier : 2517.10
+bitume : 2713.20
+membrane etancheite,paxalu,feutre bitume : 6807.10
+laine roche,rock wool : 6806.10
+laine verre,glass wool : 7019.80
+polystyrene,polystyrene expanse : 3921.11 3903.11
+mousse polyurethane : 3921.13 3909.50
+panneau sandwich,sandwich panel : 7308.90
+geotextile : 5603.14 5603.13
+geomembrane,film polyethylene,bache polyethylene : 3920.10
+bache,tarpaulin : 6306.12
+verre,vitre,vitrage,double vitrage : 7005.29 7008.00
+miroir : 7009.92 7009.91
+lavabo,wc,cuvette wc,evier ceramique,sanitaire,urinoir : 6910.10
+evier inox : 7324.10
+baignoire,receveur douche : 3922.10
+gazon synthetique : 5703.31
+tapis,moquette : 5703.2
+drapeau : 6307.90
+chiffon,rag : 6310.10 6307.10
+balai,brosse,pinceau,rouleau peinture,brush : 9603.90 9603.40
+detergent,savon liquide,produit nettoyage,liquide vaisselle,nettoyant : 3402.50
+savon : 3401.20 3401.11
+desinfectant,javel,eau javel : 3808.94 2828.90
+gel hydroalcoolique : 3808.94
+papier hygienique,essuie main,mouchoir : 4818.10 4818.20
+sac poubelle,sac plastique,sachet plastique : 3923.21
+gobelet,vaisselle jetable : 3924.10
+palette bois,pallet : 4415.20
+film etirable,stretch film : 3920.10
+corde,cordage,rope : 5607.50 5607.49
+extincteur recharge : 3813.00
+cone signalisation,signalisation plastique : 3926.90
+panneau signalisation,plaque signalisation,signaletique,road sign : 8310.00
+conteneur,container,conteneur maritime : 8609.00
+cabine saharienne,bungalow,construction prefabriquee,cabine prefabriquee,conteneur habitable,algeco,baraque chantier : 9406.90 9406.20
+seringue : 9018.31
+gant chirurgical : 4015.12
+pansement,compresse,sparadrap,trousse secours : 3005.10 3005.90
+thermometre medical : 9025.11
+tensiometre : 9018.90
+lait poudre : 0402.2
+cafe : 0901.21 0901.11
+the vert,the noir : 0902.10 0902.30
+sucre : 1701.99
+huile vegetale,huile tournesol : 1512.19
+farine : 1101.00
+riz : 1006.30
+pates alimentaires : 1902.19
+eau minerale : 2201.10
+fer repasser : 8516.40
+micro onde,four micro onde : 8516.50
+four electrique,plaque cuisson : 8516.60
+cafetiere,machine cafe : 8516.71
+machine laver,lave linge : 8450.11
+lave vaisselle : 8422.11
+aspirateur,vacuum cleaner : 8508.11 8508.19
+machine emballage,ensacheuse,etiqueteuse : 8422.40 8422.30
+station epuration,osmoseur,osmose inverse,station traitement eau,adoucisseur,dessalement : 8421.21
+secheur air,air dryer : 8421.39 8419.39
+centrifugeuse : 8421.19
+impression 3d,imprimante 3d : 8485.20
+drone : 8806.2
+robot industriel : 8479.50
+moule : 8480.71
+tableau synoptique,afficheur led,ecran geant,ecran led : 8528.59 8531.20
+aimant : 8505.19 8505.11
+electroaimant : 8505.90
+balai charbon,charbon moteur : 8545.20
+electrode terre,piquet terre,piquet cuivre,ground rod : 7419.80 7326.90
+barrette terre,barrette coupure : 8536.90
+plomberie plomb,plombs : 8309.90
+accessoire ligne,pince ancrage,pince suspension,armement ligne,ferrure : 7326.90
+bobine cuivre emaille,fil cuivre emaille : 8544.11
+carton isolant,presspahn,mica : 8546.90 6814.10
+logiciel,licence : 8523.49
+piece rechange,spare part,piece detachee,accessoire : 8487.90
+moteur,motor : 8501.5 8501
+robot : 8479.50
+electrode basique,electrode rutile,electrode : 8311.10
+module commande,module controle,controleur groupe,carte commande,module,contact auxiliaire bloc : 8537.10
+bloc differentiel,bloc declencheur,declencheur : 8536.30 8538.90
+vase expansion,ballon expansion : 7310.10 7309.00
+station meteo,pyranometre,pyranometer,anemometre,girouette,weather station,capteur irradiance : 9015.80
+capteur vibration,vibration sensor,capteur vitesse,capteur position,encodeur,codeur,encoder,speed sensor,pick up magnetique : 9031.80
+capteur,sensor,sonde,transmetteur,transmitter : 9026.20 9026.10 9026.80
+temperature transmitter,temperature probe : 9025.19
+armoire vestiaire,vestiaire metallique,armoire bureau,armoire porte,armoire dossier,armoire : 9403.10 9403.20
+botte securite pvc,botte pvc securite,botte caoutchouc securite : 6401.10
+lunette soudeur,lunette soudure : 9004.90
+plaque pvc,feuille pvc,plaque pvc expanse,plaque plastique,plaque polycarbonate,plexiglas,plaque plexiglas : 3921.12 3920.4 3920.6
+membrane bitumineuse,membrane bitume,feuille bitumineuse : 6807.10
+filtre habitacle,filtre cabine,cabin filter,filtre climatisation : 8421.39
+filtre sable : 8421.21
+tuyau hydraulique,tuyau haute pression : 4009.21 4009.31
+stainless steel flange,stainless flange : 7307.21
+stainless steel pipe,stainless steel tube : 7306.40 7304.41
+stainless steel elbow,stainless elbow : 7307.23
+stainless steel sheet,stainless steel plate : 7219.3
+spare part diesel engine,spare part engine,diesel engine part,piece moteur diesel,kit revision moteur,overhaul kit : 8409.99
+rotor,stator,piece alternateur,piece moteur electrique,bobinage : 8503.00
+piece groupe electrogene,piece transformateur : 8503.00 8504.90
+piece disjoncteur,porte fusible,fuse holder,piece cellule,chassis electrique,enveloppe coffret : 8538.90 8536.90
+piece compresseur : 8414.90
+piece climatiseur : 8415.90
+pied support antivibratile,silent bloc,plot antivibratoire,amortisseur vibration,vibration damper : 4016.99
+tapis isolant,tapis caoutchouc,rubber mat : 4016.91
+plaque caoutchouc,feuille caoutchouc,rubber sheet : 4008.21
+corde graphite,tresse graphite,tresse amiante : 6815.19 7019
+pate joint,pate thermique : 3214.10
+resine epoxy,epoxy resin,durcisseur : 3907.30 3824.99
+gaine ventilation,gaine spirale,duct : 7306.30 7308.90
+grille ventilation,bouche aeration : 7616.99 7326.90
+volet roulant,rideau metallique : 7308.90
+portail : 7308.90
+poignee porte,ferme porte,quincaillerie porte : 8302.41 8302.60
+support mural,equerre,etrier,bracket,patte fixation : 7326.90 8302.50
+anneau levage,manille,shackle,crochet levage,crochet : 7326.90
+bac retention,caisse plastique,bac plastique,poubelle,conteneur poubelle : 3923.10 3924.90
+bouteille plastique,bidon plastique,jerrican : 3923.30
+tableau affichage,affiche : 9610.00
+horloge : 9105.21
+coffret secours,trousse premier secours : 3006.50
+civiere,brancard,lit medical : 9402.90
+douche securite,lave oeil : 3922.10 7324.90
+barriere automatique,barriere levante,portillon : 8608.00 7308.90
+interphone,visiophone : 8517.69
+baie informatique,baie brassage,rack serveur : 8538.10 9403.20
+panneau brassage,patch panel : 8536.90
+convertisseur fibre,media converter,transceiver,module sfp : 8517.62
+convertisseur dc,convertisseur : 8504.40
+lampe signalisation,voyant,voyant lumineux,indicator lamp,feu signalisation,balise obstacle,balisage : 8531.80 8530.80
+cle serrage,outil isole,perche isolante,outil main,outillage main : 8205.59
+verificateur absence tension,testeur,vat,testeur tension,contrôleur : 9030.33
+camera thermique,thermographie : 9027.50 9025.19
+banc charge,load bank : 8533.40
+cuve transformateur,bushing,traversee isolante,traversee : 8546.20
+silicagel,gel silice : 2811.22
+ecrou cage : 7318.16
+bouchon acier,bouchon filete,cap acier : 7307.92
+sonde niveau,niveau gasoil,level switch,niveau cuve,interrupteur niveau,flotteur : 9026.10
+baguette tig,baguette inox,baguette soudage,tig rod,fil inox soudure : 8311.30 7223.00
+poste soudage,soudeuse,poste arc,arc welder : 8515.31 8515.39
+chauffe bain,chauffe eau gaz,chauffe bain gaz : 8419.11
+aerial work platform,work platform,scissor lift,boom lift : 8427.10 8428.90
+emergency stop button,emergency stop : 8536.50
+programmable logic controller,logic controller : 8537.10
+cylinder head gasket,plate heat exchanger gasket,exhaust gasket : 8484.10 8484.90
+flexible coupling : 8483.60
+engine water pump,water pump perkins,pompe eau : 8413.30 8413.70
+rideau air : 8414.59
+controleur permanent isolement,isolement : 9030.33
+cle : 8204.11
