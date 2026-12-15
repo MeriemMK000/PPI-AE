@@ -118,7 +118,8 @@ detendeur,reducteur pression,pressure regulator,regulateur pression : 8481.10
 distributeur hydraulique,distributeur pneumatique,hydraulic valve : 8481.20
 robinet,mitigeur,tap,faucet,melangeur,robinetterie : 8481.80
 actionneur vanne,piece vanne : 8481.90
-vis,boulon,bolt,screw,vis chc,tige filetee,vis tete hexagonale,threaded rod,boulonnerie,visserie,stud bolt,goujon,hex bolt : 7318.15
+vis,boulon,bolt,screw,vis chc,vis tete hexagonale,boulonnerie,visserie,hex bolt : 7318.15.2 7318.15
+tige filetee,threaded rod,stud bolt,goujon,vis sans tete,set screw : 7318.15.3 7318.15
 ecrou,nut : 7318.16
 vis bois,vis agglomere : 7318.12
 vis autoforeuse,vis autotaraudeuse,vis tole,self drilling : 7318.14

@@ -49,7 +49,7 @@ def charger(mdp):
 
 
 def polices():
-    f = {"Jakarta": "plus-jakarta-sans", "Inter": "inter"}
+    f = {"Atkinson": "atkinson-hyperlegible-next"}
     css = ""
     for nom, d in f.items():
         b = (NM / f"@fontsource-variable/{d}/files/{d}-latin-wght-normal.woff2").read_bytes()

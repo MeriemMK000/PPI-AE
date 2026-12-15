@@ -26,10 +26,12 @@ async def main():
         while True:
             vu.update(await g.evaluate("Object.fromEntries([...document.querySelectorAll('.l[data-i]')].map(e=>"
                                        "[e.querySelector('.de b').textContent,e.querySelector('.co b')?.textContent||'']))"))
-            s = g.locator('.pg [data-pg="1"]')
-            if not await s.count() or await s.is_disabled():
+            # la liste ne dessine que les lignes visibles : on la fait défiler
+            fin = await g.evaluate("(()=>{const b=document.querySelector('#cb'),y=b.scrollTop;"
+                                   "b.scrollTop+=b.clientHeight*.8;return b.scrollTop===y})()")
+            await g.wait_for_timeout(80)
+            if fin:
                 break
-            await s.click()
         juste = faux = vide = 0
         for d, attendu, _ in L:
             c = vu.get(d, "").replace(".", "")
