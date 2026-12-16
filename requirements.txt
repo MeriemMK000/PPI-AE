@@ -1,6 +1,5 @@
-cryptography>=42
-# extraction du PDF (tools/)
+# Outils Python facultatifs
+# extraction du tarif depuis le PDF officiel (tools/1_extraire.py … 3_publier_donnees.py)
 pymupdf>=1.24
-# tests
-playwright>=1.45
+# contrôle indépendant des fichiers Excel produits (tests/compare_xlsx.py)
 openpyxl>=3.1

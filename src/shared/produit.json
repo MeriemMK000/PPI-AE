@@ -1,0 +1,13 @@
+{
+  "nom": "PPI Studio",
+  "sousTitre": "Classement tarifaire et programmes prévisionnels d'importation",
+  "editeur": "PPI-AE",
+  "contactEmail": "licences@votre-domaine.dz",
+  "contactTel": "+213 (0) 00 00 00 00",
+  "prixDZD": 9999,
+  "appId": "dz.ppiae.studio",
+  "consoleId": "dz.ppiae.console",
+  "tarifEdition": "Tarif douanier 2024",
+  "siteDouane": "https://www.douane.gov.dz",
+  "sitePPI": "https://fonctionnement.mcepe.gov.dz"
+}

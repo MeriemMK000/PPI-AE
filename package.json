@@ -1,11 +1,37 @@
 {
-  "name": "ppi-ae-tarif-douanier",
-  "version": "1.0.0",
+  "name": "ppi-studio",
+  "productName": "PPI Studio",
+  "version": "2.0.0",
   "private": true,
-  "description": "Annuaire du tarif douanier algérien et classement tarifaire de listes Excel",
-  "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+  "description": "Classement tarifaire et programmes prévisionnels d'importation (tarif douanier algérien)",
+  "author": "PPI-AE",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "app/main.cjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && electron .",
+    "console": "node build.mjs --console && electron app-console/main.cjs",
+    "test": "node --test \"tests/unit/*.test.mjs\" && node tests/precision.mjs",
+    "e2e": "node build.mjs && node build.mjs --console && node tests/e2e.mjs && node tests/console.mjs",
+    "dist:win": "node build.mjs --release && electron-builder --win --x64 --config electron-builder.client.json",
+    "dist:console": "node build.mjs --console --release && electron-builder --linux --config electron-builder.console.json",
+    "icones": "node tools/icone.mjs",
+    "dist:console:win": "node build.mjs --console --release && electron-builder --win --config electron-builder.console.json",
+    "licence": "node tools/licence.mjs",
+    "web": "node build.mjs --web && node app-web/server.cjs"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
     "jszip": "3.10.1",
+    "lit-html": "^3.3.3",
+    "playwright": "^1.66.0",
     "xlsx": "0.18.5"
   }
 }

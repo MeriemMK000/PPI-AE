@@ -1,0 +1,18 @@
+{
+  "appId": "dz.ppiae.console",
+  "productName": "PPI Studio Console",
+  "copyright": "© PPI-AE",
+  "directories": { "output": "dist/console", "buildResources": "resources" },
+  "files": ["app-console/**/*", "package.json"],
+  "extraMetadata": { "main": "app-console/main.cjs", "name": "ppi-studio-console" },
+  "asar": true,
+  "electronLanguages": ["fr", "en-US"],
+  "electronFuses": {
+    "runAsNode": false,
+    "enableNodeOptionsEnvironmentVariable": false,
+    "enableNodeCliInspectArguments": false,
+    "onlyLoadAppFromAsar": true
+  },
+  "linux": { "target": ["AppImage"], "icon": "resources/icon-console.png", "category": "Office", "artifactName": "PPI-Studio-Console-${version}.${ext}" },
+  "win": { "target": ["portable"], "icon": "resources/icon-console.png", "artifactName": "PPI-Studio-Console-${version}-portable.${ext}" }
+}

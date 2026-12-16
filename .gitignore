@@ -36,3 +36,14 @@ travail/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Construction de l'application et clés de l'éditeur (à sauvegarder hors du dépôt)
+app/
+app-console/
+app-web/
+web-data/
+keys/
+
+# Sorties des tests automatiques
+tests/e2e-out/
+tests/console-out/

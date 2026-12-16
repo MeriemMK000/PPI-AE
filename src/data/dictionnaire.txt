@@ -1,6 +1,6 @@
-groupe electrogene,generator set,genset,diesel generator,generating set,generatrice : 8502.1 8502.2 8502.39
+groupe electrogene,generator set,genset,diesel generator,generating set : 8502.1 8502.2 8502.39
 groupe electrogene gaz,groupe electrogene essence,gas generator,groupe electrogene gaz naturel : 8502.2
-alternateur,alternator,synchronous generator : 8501.6
+alternateur,alternator,synchronous generator,generatrice,generatrice synchrone,generatrice alternative : 8501.6
 alternateur vehicule,alternateur voiture,alternateur camion,alternateur 24v,alternateur 12v : 8511.50
 demarreur,starter motor : 8511.40
 demarreur progressif,soft starter,demarreur electronique : 8504.40.5 8504.40
@@ -597,3 +597,14 @@ engine water pump,water pump perkins,pompe eau : 8413.30 8413.70
 rideau air : 8414.59
 controleur permanent isolement,isolement : 9030.33
 cle : 8204.11
+roue,roue complete,roue pneu,wheel,roue jumelee : 8708.70 8716.90.40
+roue remorque,roue semi remorque,roue jockey,jockey wheel : 8716.90.40
+essieu,axle,essieu remorque,trailer axle : 8716.90.30 8708.50
+anneau attelage,anneau traction,anneau timon,attelage,crochet attelage,tete attelage,timon,boule attelage,drawbar,drawbar eye : 8716.90.60 8708.99
+sellette attelage,fifth wheel,king pin : 8708.99 8716.90.60
+bequille,pied bequille,bequille remorque,landing gear : 8716.90.90
+solenoide,solenoid,electro aimant,electroaimant,solenoide arret : 8505.90.10
+calculateur,ecu,calculateur moteur,unite commande electronique,engine control unit : 8537.10
+carte synchronisation,module synchronisation,synchroniseur,synchronizer,controleur synchronisation : 8537.10
+relais synchronisation,synchronising relay,synchronizing relay,relais controle synchronisme : 8536.49
+moteur deutz,moteur perkins,moteur cummins,moteur volvo,moteur mtu,moteur doosan,moteur iveco,moteur john deere,moteur baudouin,moteur yanmar,moteur kubota,moteur lombardini,moteur mitsubishi,moteur scania,moteur groupe electrogene,moteur groupe : 8408.90
