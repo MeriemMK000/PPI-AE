@@ -1,0 +1,36 @@
+{
+  "appId": "dz.ppiae.studio",
+  "productName": "PPI Studio",
+  "copyright": "© PPI-AE",
+  "directories": { "output": "dist/client", "buildResources": "resources" },
+  "files": ["app/**/*", "package.json"],
+  "asar": true,
+  "electronLanguages": ["fr", "en-US", "ar"],
+  "electronFuses": {
+    "runAsNode": false,
+    "enableCookieEncryption": true,
+    "enableNodeOptionsEnvironmentVariable": false,
+    "enableNodeCliInspectArguments": false,
+    "enableEmbeddedAsarIntegrityValidation": true,
+    "onlyLoadAppFromAsar": true
+  },
+  "win": {
+    "target": [{ "target": "nsis", "arch": ["x64"] }],
+    "icon": "resources/icon.png",
+    "artifactName": "PPI-Studio-${version}-installation.${ext}",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "installerLanguages": ["fr_FR"],
+    "language": "1036",
+    "createDesktopShortcut": "always",
+    "createStartMenuShortcut": true,
+    "shortcutName": "PPI Studio",
+    "uninstallDisplayName": "PPI Studio",
+    "deleteAppDataOnUninstall": false
+  }
+}
